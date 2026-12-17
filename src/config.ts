@@ -49,7 +49,7 @@ export const SITE = {
   partners: [
     { name: 'OTP banka', img: '/img/partners/otp-icon-1.webp' },
     { name: 'Jungle', img: '/img/partners/jungle.webp' },
-    { name: 'Badel', img: '/img/partners/badell.webp' },
+    { name: 'Badel Pelinkovac', img: '/img/partners/badel-pelinkovac.webp' },
     { name: 'Orangina', img: '/img/partners/orangina.webp' },
     { name: 'Amazinga', img: '/img/partners/amazinga.webp' },
     { name: 'Friendly Fire', img: '/img/partners/friendly-fire.webp' },
